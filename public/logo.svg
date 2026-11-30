@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#2e7042"/><stop offset="1" stop-color="#153c28"/></linearGradient></defs>
+<circle cx="120" cy="120" r="108" fill="#f8f5e9" stroke="url(#g)" stroke-width="8"/>
+<circle cx="120" cy="120" r="94" fill="none" stroke="#c6a66a" stroke-width="2" stroke-dasharray="3 7"/>
+<path d="M42 155 Q82 128 119 155 T198 155 L198 186 Q120 207 42 186Z" fill="#2f7043"/>
+<path d="M55 154 Q91 131 120 151 Q151 128 185 154" fill="none" stroke="#f4e8c7" stroke-width="4"/>
+<path d="M74 135 L74 92 L120 58 L166 92 L166 135" fill="#e5c88d" stroke="#234c32" stroke-width="5" stroke-linejoin="round"/>
+<path d="M65 94 L120 49 L175 94" fill="none" stroke="#234c32" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="108" y="101" width="25" height="34" rx="2" fill="#fff8e9"/>
+<path d="M120 45 C102 28 83 34 82 51 C99 57 112 54 120 45Z" fill="#4c8a4d"/>
+<path d="M120 45 C138 26 158 32 159 49 C141 57 128 54 120 45Z" fill="#79a64e"/>
+<path d="M120 45 Q120 31 120 20" stroke="#315f37" stroke-width="4" fill="none"/>
+<path d="M48 177 Q83 165 120 179 T192 177" fill="none" stroke="#d9e5c8" stroke-width="4"/>
+<text x="120" y="222" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#234c32">GROWN WITH CARE</text>
+</svg>
