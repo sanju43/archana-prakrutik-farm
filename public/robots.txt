@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://archana-prakrutik-farm-5hlwir9hk-sanjay-d306.vercel.app/sitemap.xml
